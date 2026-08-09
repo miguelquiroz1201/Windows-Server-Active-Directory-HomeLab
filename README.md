@@ -23,8 +23,8 @@ I built this lab to get more practice with Windows Server 2022 and Active Direct
 - Created user accounts and placed them in the correct OUs
 - Created security groups and added users to them
 - Practiced changing user passwords
-- Used `nslookup` to check DNS resolution
-- Checked the `SYSVOL` and `NETLOGON` shares
+- Used nslookup to check DNS resolution
+- Checked the SYSVOL and NETLOGON shares
 
 ## Help Desk Practice
 
