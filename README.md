@@ -2,14 +2,14 @@
 
 ## Project Overview
 
-I built this lab to get more practice with Windows Server 2022 and Active Directory. I set up DC01 as the domain controller, created the `homelab.local` domain, and used a Windows 11 computer to test the setup.
+I built this lab to get more practice with Windows Server 2022 and Active Directory. I set up DC01 as the domain controller, created the homelab.local domain, and used a Windows 11 computer to test the setup.
 
 ## Lab Environment
 
 - VMware
 - Windows Server 2022
 - DC01
-- `homelab.local`
+- homelab.local
 - Active Directory Domain Services
 - Windows Server DNS
 - Windows 11
@@ -18,7 +18,7 @@ I built this lab to get more practice with Windows Server 2022 and Active Direct
 
 - Set up Windows Server 2022 as a domain controller
 - Installed Active Directory Domain Services
-- Created the `homelab.local` domain
+- Created the homelab.local domain
 - Created OUs for IT, HR, Finance, Sales, and Workstations
 - Created user accounts and placed them in the correct OUs
 - Created security groups and added users to them
